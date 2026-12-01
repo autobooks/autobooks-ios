@@ -2,6 +2,11 @@
 
 All notable changes to the Autobooks iOS SDK.
 
+## [2.4.1] - 2026-12-01
+
+### Notice
+- **Last CocoaPods release.** 2.4.1 is the last version of the Autobooks SDK published to CocoaPods (CocoaPods trunk accepts no new versions after 2026-12-02). The pod is now marked deprecated, so `pod install` and `pod update` print a notice that points to Swift Package Manager. Nothing stops working: CocoaPods installs of this and earlier versions keep building. Every 2.x version, and all future versions, are available through Swift Package Manager from https://github.com/autobooks/autobooks-ios. To move, remove `pod 'Autobooks'` from your `Podfile`, run `pod install` (or `pod deintegrate` if it was your only pod), then add the package; the frameworks are the same. The frameworks in 2.4.1 are the 2.4.0 binaries, bit for bit (they still report 2.4.0 in their Info.plist and in `AB.version`); only the pod metadata changes.
+
 ## [2.4.0] - 2026-06-23
 
 ### New Features
