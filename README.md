@@ -20,14 +20,19 @@ On July 8th 2024, Apple changed the runtime requirement for Tap to Pay from iOS 
 
 ## 1. Install the Autobooks SDK
 
-CocoaPods, Swift Package Manager, and manual installs are supported.
+Swift Package Manager and manual installs are supported.
 
-### CocoaPods
+### Swift Package Manager
 
-To integrate using CocoaPods, add the following to your `Podfile`.
+In Xcode, choose *File ▸ Add Package Dependencies…*, enter `https://github.com/autobooks/autobooks-ios`, and add the package to your app target with the dependency rule *Up to Next Major Version* from `2.4.1` (or an exact version). Choose **one** product:
 
-```ruby
-pod 'Autobooks'
+- `Autobooks` — the full SDK; it brings `triPOSMobileSDK` with it.
+- `Autobooks-FiservOnly` — the smaller Fiserv-only flavor (see _Alternate framework flavors_).
+
+In a `Package.swift`:
+
+```swift
+.package(url: "https://github.com/autobooks/autobooks-ios", from: "2.4.1")
 ```
 
 ### Manual install
